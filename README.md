@@ -40,26 +40,38 @@ Big Data Engineer| ☁️ Azure Data Engineer  | Building Scalable Data Pipeline
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/AhmedElrayah2/covid19-data-engineering-project-CICD-pipeline" target="_blank">
-        <h3 align="center">🦠 COVID-19 Data Engineering Project</h3>
-        <p align="center">
+      <h3 align="center">
+        <a href="https://github.com/AhmedElrayah2/covid19-data-engineering-project-CICD-pipeline">
+          🦠 COVID-19 Data Engineering Project
+        </a>
+      </h3>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/covid19-data-engineering-project-CICD-pipeline">
           <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </p>
-        <p align="center">
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/covid19-data-engineering-project-CICD-pipeline">
           End-to-end data engineering pipeline with CI/CD automation on Azure.
-        </p>
-      </a>
+        </a>
+      </p>
     </td>
     <td width="50%">
-      <a href="https://github.com/AhmedElrayah2/Big-data-telecom-congestions--fault-detections-pipeline" target="_blank">
-        <h3 align="center">📡 Real-Time Big Data Telecom Congestion & Fault Detection Pipeline</h3>
-        <p align="center">
+      <h3 align="center">
+        <a href="https://github.com/AhmedElrayah2/Big-data-telecom-congestions--fault-detections-pipeline">
+          📡 Real-Time Big Data Telecom Congestion & Fault Detection Pipeline
+        </a>
+      </h3>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/Big-data-telecom-congestions--fault-detections-pipeline">
           <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </p>
-        <p align="center">
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/Big-data-telecom-congestions--fault-detections-pipeline">
           Real-time Big Data pipeline using Kafka, Spark, PostgreSQL & Grafana.
-        </p>
-      </a>
+        </a>
+      </p>
     </td>
   </tr>
 </table>
