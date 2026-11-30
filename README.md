@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmed Elrayah</h1>
 
 <h3 align="center">
-☁️ Azure Data Engineer | Big Data Enthusiast | Building Scalable Data Pipelines & Analytics Solutions
+ Big Data Engineer | ☁️ Azure Data Engineer | Building Scalable Data Pipelines & Analytics Solutions
 </h3>
 
 <hr>
