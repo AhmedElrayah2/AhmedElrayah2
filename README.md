@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmed Elrayah</h1>
 
 <h3 align="center">
-☁️ Azure Data Engineer | Building Scalable Data Pipelines & Analytics Solutions
+☁️ Azure Data Engineer | Big Data Enthusiast | Building Scalable Data Pipelines & Analytics Solutions
 </h3>
 
 <hr>
@@ -15,16 +15,22 @@
   <img src="https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Azure_Data_Lake-0089D6?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Azure_Stream_Analytics-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
 <ul>
   <li><b>Languages:</b> Python, SQL</li>
   <li><b>Data Engineering:</b> ETL / ELT Pipelines, Data Ingestion, Data Transformation, Data Warehousing</li>
+  <li><b>Big Data:</b> Apache Hadoop, Apache Spark, Apache Kafka, Apache Airflow, Snowflake</li>
   <li><b>Azure Services:</b> Azure Data Factory, Azure Data Lake Storage Gen2, Azure Synapse Analytics, Azure Stream Analytics</li>
-  <li><b>Databases:</b> Azure SQL Database, Dedicated SQL Pool</li>
-  <li><b>Tools:</b> Azure Portal, Azure DevOps, GitHub, Jupyter Notebook, Power BI, Excel</li>
+  <li><b>Databases:</b> Azure SQL Database, Dedicated SQL Pool, Snowflake</li>
+  <li><b>Tools:</b> Azure Portal, Azure DevOps, GitHub, Jupyter Notebook, Excel</li>
+  <li><b>What I Learned Behind the Tools:</b> Distributed Data Processing, Stream & Batch Ingestion, Workflow Orchestration, Data Lakehouse Architecture, Real-Time Analytics, Pipeline Automation & CI/CD, Data Modeling & Optimization</li>
 </ul>
 
 <hr><h3>
