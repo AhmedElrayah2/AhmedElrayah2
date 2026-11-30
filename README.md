@@ -40,7 +40,7 @@ Big Data Engineer| ☁️ Azure Data Engineer  | Building Scalable Data Pipeline
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/AhmedAlriah/covid19-data-engineering-project-CICD-pipeline" target="_blank">
+      <a href="https://github.com/AhmedElrayah2/covid19-data-engineering-project-CICD-pipeline" target="_blank">
         <h3 align="center">🦠 COVID-19 Data Engineering Project</h3>
         <p align="center">
           <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -51,7 +51,7 @@ Big Data Engineer| ☁️ Azure Data Engineer  | Building Scalable Data Pipeline
       </a>
     </td>
     <td width="50%">
-      <a href="#" target="_blank">
+      <a href="https://github.com/AhmedElrayah2/Big-data-telecom-congestions--fault-detections-pipeline" target="_blank">
         <h3 align="center">📡 Real-Time Big Data Telecom Congestion & Fault Detection Pipeline</h3>
         <p align="center">
           <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
