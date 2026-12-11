@@ -36,7 +36,6 @@ Big Data Engineer| ☁️ Azure Data Engineer  | Building Scalable Data Pipeline
 <hr>
 
 <h2>🚀 Featured Projects</h2>
-
 <table>
   <tr>
     <td width="50%">
@@ -74,8 +73,29 @@ Big Data Engineer| ☁️ Azure Data Engineer  | Building Scalable Data Pipeline
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">
+        <a href="https://github.com/AhmedElrayah2/Telecom-RealTime-Datawarehouse-cdr-project/tree/main">
+          🏢 Telecom Real-Time Data Warehouse (CDR) Project
+        </a>
+      </h3>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/Telecom-RealTime-Datawarehouse-cdr-project/tree/main">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/AhmedElrayah2/Telecom-RealTime-Datawarehouse-cdr-project/tree/main">
+          End-to-end Streaming pipeline using Kafka, Spark, and Snowflake with Incremental Load.
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <!-- مساحة فارغة للحفاظ على التنسيق أو يمكنك إضافة مشروع رابع هنا مستقبلاً -->
+    </td>
+  </tr>
 </table>
-
 ---
 
 ## 📫 Let's Connect!
